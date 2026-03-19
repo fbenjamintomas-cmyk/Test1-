@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartRing Pro - Tu Salud en tu Dedo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- HEADER TICKER -->
+    <div class="ticker-container">
+        <div class="ticker-content">
+            <span class="ticker-item">⚡ Pago Seguro</span>
+            <span class="ticker-item">🛒 Recibe a Tiempo</span>
+            <span class="ticker-item">❤️ Envío Gratis</span>
+            <span class="ticker-item">⚡ Pago Seguro</span>
+            <span class="ticker-item">🛒 Recibe a Tiempo</span>
+            <span class="ticker-item">❤️ Envío Gratis</span>
+            <span class="ticker-item">⚡ Pago Seguro</span>
+            <span class="ticker-item">🛒 Recibe a Tiempo</span>
+            <span class="ticker-item">❤️ Envío Gratis</span>
+        </div>
+    </div>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="badge">✨ Tecnología Premium a Precio Accesible</div>
+                
+                <h1 class="hero-title">
+                    <span class="gradient-text">SmartRing Pro</span>
+                    <br>
+                    Tu Salud en tu Dedo
+                </h1>
+
+                <p class="hero-description">
+                    Monitorea tu ritmo cardíaco, calidad del sueño, actividad diaria y más. Diseño elegante, batería de 14 días y resistente al agua.
+                </p>
+
+                <div class="features-list">
+                    <div class="feature-item">
+                        <span class="check">✓</span>
+                        <span>Monitoreo 24/7</span>
+                    </div>
+                    <div class="feature-item">
+                        <span class="check">✓</span>
+                        <span>Batería 14 días</span>
+                    </div>
+                    <div class="feature-item">
+                        <span class="check">✓</span>
+                        <span>Resistente al agua</span>
+                    </div>
+                </div>
+
+                <div class="info-box">
+                    <div class="countdown-box">
+                        <p class="info-label">OFERTA TERMINA EN</p>
+                        <div class="countdown" id="countdown">
+                            <div class="time-unit">
+                                <span class="time-value" id="hours">12</span>
+                                <span class="time-label">hrs</span>
+                            </div>
+                            <div class="time-unit">
+                                <span class="time-value" id="minutes">34</span>
+                                <span class="time-label">min</span>
+                            </div>
+                            <div class="time-unit">
+                                <span class="time-value" id="seconds">56</span>
+                                <span class="time-label">seg</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="stock-box">
+                        <p class="info-label">UNIDADES DISPONIBLES</p>
+                        <p class="stock-number" id="stock">127</p>
+                        <div class="stock-bar">
+                            <div class="stock-fill" id="stock-fill" style="width: 63.5%;"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="price-section">
+                    <div class="price-display">
+                        <span class="price-current">$34.990</span>
+                        <span class="price-original">$59.990</span>
+                    </div>
+                    <p class="shipping-text">Envío gratis a todo el país</p>
+                    <button class="cta-button" onclick="scrollToOffers()">Comprar Ahora</button>
+                </div>
+            </div>
+
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800&q=80" alt="SmartRing Pro">
+            </div>
+        </div>
+    </section>
+
+    <!-- FEATURES SECTION -->
+    <section class="features">
+        <div class="container">
+            <h2>Características Principales</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">❤️</div>
+                    <h3>Monitoreo Cardíaco</h3>
+                    <p>Controla tu ritmo cardíaco en tiempo real y recibe alertas si detecta anomalías.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">😴</div>
+                    <h3>Análisis del Sueño</h3>
+                    <p>Obtén datos detallados sobre la calidad de tu sueño y mejora tus hábitos.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Actividad Diaria</h3>
+                    <p>Registra tus pasos, calorías quemadas y movimiento durante todo el día.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔋</div>
+                    <h3>Batería Duradera</h3>
+                    <p>14 días de autonomía con una sola carga. Perfecto para viajes.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BULK OFFERS SECTION -->
+    <section class="bulk-offers" id="offers">
+        <div class="container">
+            <h2>Ofertas por Cantidad</h2>
+            <p class="section-subtitle">Cuantos más compres, más ahorras</p>
+            
+            <div class="offers-grid">
+                <div class="offer-card">
+                    <div class="offer-badge">Mejor Precio</div>
+                    <h3>1 Anillo</h3>
+                    <div class="offer-price">
+                        <span class="price-new">$34.990</span>
+                        <span class="price-old">$59.990</span>
+                    </div>
+                    <p class="discount-text">Ahorra 42%</p>
+                    <button class="offer-button" onclick="addToCart(1)">Agregar al Carrito</button>
+                </div>
+
+                <div class="offer-card featured">
+                    <div class="offer-badge featured-badge">MÁS POPULAR</div>
+                    <h3>2 Anillos</h3>
+                    <div class="offer-price">
+                        <span class="price-new">$69.990</span>
+                        <span class="price-old">$119.980</span>
+                    </div>
+                    <p class="discount-text">Ahorra 42% + Regalo</p>
+                    <button class="offer-button featured-button" onclick="addToCart(2)">Agregar al Carrito</button>
+                </div>
+
+                <div class="offer-card">
+                    <div class="offer-badge">Mejor Valor</div>
+                    <h3>3 Anillos</h3>
+                    <div class="offer-price">
+                        <span class="price-new">$79.900</span>
+                        <span class="price-old">$179.970</span>
+                    </div>
+                    <p class="discount-text">Ahorra 56% + 2 Regalos</p>
+                    <button class="offer-button" onclick="addToCart(3)">Agregar al Carrito</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- REVIEWS SECTION -->
+    <section class="reviews">
+        <div class="container">
+            <h2>Lo que Dicen Nuestros Clientes</h2>
+            <div class="reviews-carousel">
+                <div class="reviews-track" id="reviews-track">
+                    <div class="review-card">
+                        <div class="review-header">
+                            <img src="https://i.pravatar.cc/150?img=1" alt="Carlos Mendoza" class="avatar">
+                            <div>
+                                <p class="review-name">Carlos Mendoza</p>
+                                <div class="stars">★★★★★</div>
+                            </div>
+                        </div>
+                        <p class="review-text">"Excelente producto. La batería dura mucho y el monitoreo es muy preciso. Lo recomiendo."</p>
+                        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=200&q=80" alt="Producto" class="review-image">
+                    </div>
+
+                    <div class="review-card">
+                        <div class="review-header">
+                            <img src="https://i.pravatar.cc/150?img=2" alt="Sofia García" class="avatar">
+                            <div>
+                                <p class="review-name">Sofia García</p>
+                                <div class="stars">★★★★★</div>
+                            </div>
+                        </div>
+                        <p class="review-text">"Superó mis expectativas. Muy cómodo de usar y el diseño es hermoso. Perfecto."</p>
+                        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=200&q=80" alt="Producto" class="review-image">
+                    </div>
+
+                    <div class="review-card">
+                        <div class="review-header">
+                            <img src="https://i.pravatar.cc/150?img=3" alt="Juan López" class="avatar">
+                            <div>
+                                <p class="review-name">Juan López</p>
+                                <div class="stars">★★★★★</div>
+                            </div>
+                        </div>
+                        <p class="review-text">"Llegó rápido y bien empacado. El producto es de muy buena calidad. Muy satisfecho."</p>
+                        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=200&q=80" alt="Producto" class="review-image">
+                    </div>
+
+                    <div class="review-card">
+                        <div class="review-header">
+                            <img src="https://i.pravatar.cc/150?img=4" alt="María Rodríguez" class="avatar">
+                            <div>
+                                <p class="review-name">María Rodríguez</p>
+                                <div class="stars">★★★★★</div>
+                            </div>
+                        </div>
+                        <p class="review-text">"Funciona perfecto. El monitoreo de sueño es muy útil. Recomendado 100%."</p>
+                        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=200&q=80" alt="Producto" class="review-image">
+                    </div>
+
+                    <div class="review-card">
+                        <div class="review-header">
+                            <img src="https://i.pravatar.cc/150?img=5" alt="Diego Fernández" class="avatar">
+                            <div>
+                                <p class="review-name">Diego Fernández</p>
+                                <div class="stars">★★★★★</div>
+                            </div>
+                        </div>
+                        <p class="review-text">"Mejor que otros anillos inteligentes. Precio muy competitivo. Muy feliz."</p>
+                        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=200&q=80" alt="Producto" class="review-image">
+                    </div>
+
+                    <div class="review-card">
+                        <div class="review-header">
+                            <img src="https://i.pravatar.cc/150?img=6" alt="Laura Martínez" class="avatar">
+                            <div>
+                                <p class="review-name">Laura Martínez</p>
+                                <div class="stars">★★★★★</div>
+                            </div>
+                        </div>
+                        <p class="review-text">"Increíble relación precio-calidad. El envío fue muy rápido. Totalmente recomendado."</p>
+                        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=200&q=80" alt="Producto" class="review-image">
+                    </div>
+
+                    <div class="review-card">
+                        <div class="review-header">
+                            <img src="https://i.pravatar.cc/150?img=7" alt="Pedro González" class="avatar">
+                            <div>
+                                <p class="review-name">Pedro González</p>
+                                <div class="stars">★★★★★</div>
+                            </div>
+                        </div>
+                        <p class="review-text">"Excelente servicio al cliente. El producto es de primera calidad. Muy satisfecho."</p>
+                        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=200&q=80" alt="Producto" class="review-image">
+                    </div>
+
+                    <div class="review-card">
+                        <div class="review-header">
+                            <img src="https://i.pravatar.cc/150?img=8" alt="Andrea Silva" class="avatar">
+                            <div>
+                                <p class="review-name">Andrea Silva</p>
+                                <div class="stars">★★★★★</div>
+                            </div>
+                        </div>
+                        <p class="review-text">"Llevo 2 meses usándolo y funciona perfecto. Muy recomendado para todos."</p>
+                        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=200&q=80" alt="Producto" class="review-image">
+                    </div>
+
+                    <div class="review-card">
+                        <div class="review-header">
+                            <img src="https://i.pravatar.cc/150?img=9" alt="Roberto Díaz" class="avatar">
+                            <div>
+                                <p class="review-name">Roberto Díaz</p>
+                                <div class="stars">★★★★★</div>
+                            </div>
+                        </div>
+                        <p class="review-text">"Mejor inversión que he hecho. Calidad premium a precio accesible. Excelente."</p>
+                        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=200&q=80" alt="Producto" class="review-image">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ SECTION -->
+    <section class="faq">
+        <div class="container">
+            <h2>Preguntas Frecuentes</h2>
+            
+            <div class="faq-item">
+                <button class="faq-question" onclick="toggleFAQ(this)">
+                    ¿Cuál es la duración de la batería?
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>La batería del SmartRing Pro dura aproximadamente 14 días con un uso normal. Esto depende de la frecuencia de uso y las características activadas.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question" onclick="toggleFAQ(this)">
+                    ¿Es resistente al agua?
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Sí, el SmartRing Pro es resistente al agua hasta 50 metros de profundidad. Puedes usarlo mientras nadas o tomas una ducha sin problemas.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question" onclick="toggleFAQ(this)">
+                    ¿Con qué dispositivos es compatible?
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>El SmartRing Pro es compatible con iOS 12.0 o superior y Android 6.0 o superior. Funciona con la mayoría de smartphones modernos.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question" onclick="toggleFAQ(this)">
+                    ¿Cuál es la garantía?
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Todos nuestros productos incluyen garantía de 2 años. Si tienes algún problema, nos encargaremos de repararlo o reemplazarlo.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question" onclick="toggleFAQ(this)">
+                    ¿Cuánto tiempo tarda el envío?
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>El envío es gratis y tarda entre 3-5 días hábiles en llegar a tu domicilio. Realizamos envíos a todo el país.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question" onclick="toggleFAQ(this)">
+                    ¿Puedo devolver el producto?
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Sí, tenemos una política de devolución de 30 días. Si no estás satisfecho, puedes devolver el producto sin hacer preguntas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA FINAL SECTION -->
+    <section class="cta-final">
+        <div class="container">
+            <h2>¿Listo para Mejorar tu Salud?</h2>
+            <p>Únete a miles de clientes satisfechos. Oferta limitada a 127 unidades.</p>
+            <button class="cta-button-large" onclick="scrollToOffers()">Comprar Ahora - $34.990</button>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 SmartRing Pro. Todos los derechos reservados.</p>
+            <p>Envío gratis | Garantía 2 años | Devolución 30 días</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

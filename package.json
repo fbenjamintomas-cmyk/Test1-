@@ -1,0 +1,18 @@
+{
+  "name": "smart-ring-landing",
+  "version": "1.0.0",
+  "description": "SmartRing Pro - Landing Page de Venta",
+  "main": "index.html",
+  "scripts": {
+    "start": "python3 -m http.server 8000",
+    "dev": "python3 -m http.server 8000"
+  },
+  "keywords": [
+    "smartring",
+    "landing-page",
+    "health",
+    "wearable"
+  ],
+  "author": "",
+  "license": "MIT"
+}
